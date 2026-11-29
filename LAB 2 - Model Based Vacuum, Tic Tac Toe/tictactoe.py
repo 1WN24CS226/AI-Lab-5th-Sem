@@ -11,7 +11,6 @@ while True:
     if not 0 <= move < 9 or board[move] in "XO":
         print("Invalid move, try again.")
         continue
-
     board[move] = player
     if any(board[a]==board[b]==board[c]==player for a,b,c in wins):
         print(f"Player {player} wins!")
