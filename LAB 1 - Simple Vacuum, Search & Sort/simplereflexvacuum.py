@@ -6,7 +6,6 @@ while Rooms['A'] != "Clean" or Rooms['B'] != "Clean":
         Rooms[curr_room] = "Clean"
     else:
         print("Room is Clean")
-
         if curr_room == "A":
             curr_room = "B"
         elif curr_room == "B":
